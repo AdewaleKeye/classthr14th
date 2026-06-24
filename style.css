@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: green;
+    display: flex;
+    padding: 10px 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1{
+    color: white;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+
+.navlink li{
+    display: inline-block;
+    color: white;
+    padding: 0 10px;
+}
+
+.menu{
+    display: none;
+}
+
+@media (min-width: 0px) and (max-width:319px) {
+
+    .menu{
+        display: inline-block;
+    }
+    .navlink{
+        display: none;
+    }
+
+    .navbar{
+        background-color: silver;
+        padding: 30px 30px;
+    }
+
+    .navbar h1{
+        color: black;
+    }
+}
+
+@media (min-width: 320px) and (max-width:480px) {
+
+    .menu{
+        display: inline-block;
+    }
+    .navlink{
+        display: none;
+    }
+
+    .navbar{
+        background-color: silver;
+        padding: 10px 30px;
+    }
+
+    .navbar h1{
+        color: black;
+    }
+}
+
+@media (min-width: 481px) and (max-width:768px) {
+
+    .menu{
+        display: inline-block;
+    }
+    .navlink{
+        display: none;
+    }
+
+    .navbar{
+        background-color: silver;
+        padding: 10px 30px;
+    }
+
+    .navbar h1{
+        color: black;
+    }
+}
+
+@media (min-width: 769px) and (max-width:1279px) {
+    .menu{
+        display: none;
+    }
+
+    .navbar{
+        padding: 20px 40px;
+    }
+
+}
